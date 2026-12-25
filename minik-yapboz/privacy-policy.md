@@ -1,4 +1,4 @@
-# Minik Yapboz Privacy Policy
+# Minik Penguin Privacy Policy
 
 **Effective Date:** December 25, 2026
 **Last Updated:** December 25, 2026
@@ -7,7 +7,7 @@
 
 ## 1. Summary
 
-Minik Yapboz ("the App") is a jigsaw puzzle game for iPhone that teaches English words to children aged 5 and under, developed by H. Kürşat Şimşek ("we," "us," or "our").
+Minik Penguin ("the App") is a jigsaw puzzle game for iPhone that teaches English words to children aged 5 and under, developed by H. Kürşat Şimşek ("we," "us," or "our").
 
 **The App does not collect, store on any server, or share any personal information.** In particular:
 
@@ -39,7 +39,7 @@ The friendly voice, sound effects and music are recordings that come inside the 
 
 ## 5. Children's Privacy
 
-Minik Yapboz is designed for children aged 5 and under and follows Apple's Kids Category requirements. Settings, the word list, resetting the progress and the link to this policy are all behind a parental gate.
+Minik Penguin is designed for children aged 5 and under and follows Apple's Kids Category requirements. Settings, the word list, resetting the progress and the link to this policy are all behind a parental gate.
 
 Because the App collects no personal information from anyone, there is no personal data held by us to review, correct or delete, and no data is used for advertising or profiling. We designed the App this way so that it meets children's privacy laws such as COPPA (United States), the GDPR (European Union and United Kingdom) and KVKK (Türkiye) by collecting nothing at all.
 
@@ -57,14 +57,14 @@ If you have any questions about this privacy policy, please contact us at:
 
 <a id="tr"></a>
 
-# Minik Yapboz Gizlilik Politikası
+# Minik Penguen Gizlilik Politikası
 
 **Yürürlük tarihi:** 25 Aralık 2026
 **Son güncelleme:** 25 Aralık 2026
 
 ## 1. Özet
 
-Minik Yapboz ("Uygulama"), 5 yaş ve altındaki çocuklara İngilizce kelime öğreten, H. Kürşat Şimşek tarafından geliştirilen bir iPhone yapboz oyunudur.
+Minik Penguen ("Uygulama"), 5 yaş ve altındaki çocuklara İngilizce kelime öğreten, H. Kürşat Şimşek tarafından geliştirilen bir iPhone yapboz oyunudur.
 
 **Uygulama hiçbir kişisel veri toplamaz, hiçbir sunucuda saklamaz ve kimseyle paylaşmaz.** Ayrıca:
 
@@ -96,7 +96,7 @@ Konuşan ses, ses efektleri ve müzik, Uygulamanın içinde gelen kayıtlardır.
 
 ## 5. Çocukların Gizliliği
 
-Minik Yapboz 5 yaş ve altındaki çocuklar için tasarlanmıştır ve Apple'ın Çocuklar (Kids) kategorisi kurallarına uyar. Ayarlar, kelime listesi, ilerlemeyi sıfırlama ve bu politikanın bağlantısı ebeveyn kapısının arkasındadır.
+Minik Penguen 5 yaş ve altındaki çocuklar için tasarlanmıştır ve Apple'ın Çocuklar (Kids) kategorisi kurallarına uyar. Ayarlar, kelime listesi, ilerlemeyi sıfırlama ve bu politikanın bağlantısı ebeveyn kapısının arkasındadır.
 
 Uygulama kimseden kişisel veri toplamadığı için elimizde incelenecek, düzeltilecek ya da silinecek kişisel veri yoktur; hiçbir veri reklam ya da profil çıkarma için kullanılmaz. Uygulamayı, hiçbir veri toplamayarak COPPA (ABD), GDPR (Avrupa Birliği ve Birleşik Krallık) ve KVKK (Türkiye) gibi çocukların gizliliğini koruyan düzenlemelere uyacak şekilde tasarladık.
 
