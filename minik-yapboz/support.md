@@ -1,8 +1,8 @@
-# Minik Yapboz Support
+# Minik Penguin Support
 
 [Türkçe metin aşağıdadır.](#tr)
 
-Minik Yapboz is a calm jigsaw puzzle game that teaches English words to children aged 5 and under. Pick an animal or a fruit, put the picture together, watch it come alive and hear its name in English. No ads, no internet, no reading needed.
+Minik Penguin is a calm jigsaw puzzle game that teaches English words to children aged 5 and under. Pick an animal or a fruit, put the picture together, watch it come alive and hear its name in English. No ads, no internet, no reading needed.
 
 ## Contact
 
@@ -23,7 +23,7 @@ We usually reply within a few days. If something is not working, please tell us 
 ## Frequently Asked Questions
 
 **Does it need the internet?**
-No. Minik Yapboz works fully offline and never connects to the internet.
+No. Minik Penguin works fully offline and never connects to the internet.
 
 **Are there ads or in-app purchases?**
 No. There are no ads, no in-app purchases and no links for children to tap.
@@ -41,15 +41,15 @@ Check the volume, and the sound, music and voice switches in the parents' area. 
 iPhone with iOS 26 or later.
 
 **Privacy**
-Minik Yapboz collects no personal data. See the [privacy policy](privacy-policy).
+Minik Penguin collects no personal data. See the [privacy policy](privacy-policy).
 
 ---
 
 <a id="tr"></a>
 
-# Minik Yapboz Destek
+# Minik Penguen Destek
 
-Minik Yapboz, 5 yaş ve altındaki çocuklara İngilizce kelime öğreten sakin bir yapboz oyunu. Bir hayvan ya da meyve seç, resmi tamamla, canlanışını izle ve İngilizce adını dinle. Reklam yok, internet yok, okuma gerekmez.
+Minik Penguen, 5 yaş ve altındaki çocuklara İngilizce kelime öğreten sakin bir yapboz oyunu. Bir hayvan ya da meyve seç, resmi tamamla, canlanışını izle ve İngilizce adını dinle. Reklam yok, internet yok, okuma gerekmez.
 
 ## İletişim
 
@@ -70,7 +70,7 @@ Genellikle birkaç gün içinde cevap veririz. Bir şey çalışmıyorsa iPhone 
 ## Sık Sorulan Sorular
 
 **İnternet gerekiyor mu?**
-Hayır. Minik Yapboz tamamen çevrimdışı çalışır ve internete hiç bağlanmaz.
+Hayır. Minik Penguen tamamen çevrimdışı çalışır ve internete hiç bağlanmaz.
 
 **Reklam ya da uygulama içi satın alma var mı?**
 Hayır. Reklam, uygulama içi satın alma ya da çocuğun dokunabileceği bir bağlantı yoktur.
@@ -88,4 +88,4 @@ Ses düzeyine ve ebeveyn alanındaki ses, müzik ve seslendirme anahtarlarına b
 iOS 26 ya da daha yeni bir sürüme sahip iPhone'larda.
 
 **Gizlilik**
-Minik Yapboz hiçbir kişisel veri toplamaz. Ayrıntılar için [gizlilik politikası](privacy-policy#tr).
+Minik Penguen hiçbir kişisel veri toplamaz. Ayrıntılar için [gizlilik politikası](privacy-policy#tr).
