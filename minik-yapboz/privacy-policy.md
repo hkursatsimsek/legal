@@ -1,13 +1,13 @@
 # Minik Penguin Privacy Policy
 
 **Effective Date:** December 25, 2026
-**Last Updated:** December 25, 2026
+**Last Updated:** December 26, 2026
 
 [Türkçe metin aşağıdadır.](#tr)
 
 ## 1. Summary
 
-Minik Penguin ("the App") is a jigsaw puzzle game for iPhone that teaches English words to children aged 5 and under, developed by H. Kürşat Şimşek ("we," "us," or "our").
+Minik Penguin ("the App") is a jigsaw puzzle game for iPhone and iPad that teaches English words to children aged 5 and under, developed by H. Kürşat Şimşek ("we," "us," or "our").
 
 **The App does not collect, store on any server, or share any personal information.** In particular:
 
@@ -22,7 +22,8 @@ Minik Penguin ("the App") is a jigsaw puzzle game for iPhone that teaches Englis
 To let your child carry on playing where they stopped, the App keeps the following in its own storage on your device:
 
 - Which puzzles are finished or half done
-- How often each word has been heard, when it was last heard, and when the word game last asked for it
+- How often each word has been heard, when it was last heard, when the word game last asked for it, and how well your child knows it
+- How hard the word, memory and shadow games currently are
 - The sound, music and voice settings a parent has chosen, and the tune chosen on the first screen
 
 We never receive any of this data. It is deleted when you delete the App. A parent can also reset the progress at any time in the parents' area.
@@ -60,11 +61,11 @@ If you have any questions about this privacy policy, please contact us at:
 # Minik Penguen Gizlilik Politikası
 
 **Yürürlük tarihi:** 25 Aralık 2026
-**Son güncelleme:** 25 Aralık 2026
+**Son güncelleme:** 26 Aralık 2026
 
 ## 1. Özet
 
-Minik Penguen ("Uygulama"), 5 yaş ve altındaki çocuklara İngilizce kelime öğreten, H. Kürşat Şimşek tarafından geliştirilen bir iPhone yapboz oyunudur.
+Minik Penguen ("Uygulama"), 5 yaş ve altındaki çocuklara İngilizce kelime öğreten, H. Kürşat Şimşek tarafından geliştirilen bir iPhone ve iPad yapboz oyunudur.
 
 **Uygulama hiçbir kişisel veri toplamaz, hiçbir sunucuda saklamaz ve kimseyle paylaşmaz.** Ayrıca:
 
@@ -79,7 +80,8 @@ Minik Penguen ("Uygulama"), 5 yaş ve altındaki çocuklara İngilizce kelime ö
 Çocuğunuz kaldığı yerden devam edebilsin diye Uygulama şunları cihazınızda, kendi depolama alanında tutar:
 
 - Hangi yapbozların bittiği ya da yarım kaldığı
-- Her kelimenin kaç kez duyulduğu, en son ne zaman duyulduğu ve kelime oyununda en son ne zaman sorulduğu
+- Her kelimenin kaç kez duyulduğu, en son ne zaman duyulduğu, kelime oyununda en son ne zaman sorulduğu ve çocuğunuzun onu ne kadar bildiği
+- Kelime, hafıza ve gölge oyunlarının o anki zorluğu
 - Ebeveynin seçtiği ses, müzik ve seslendirme ayarları ile ilk ekranda seçilen ezgi
 
 Bu verilerin hiçbiri bize ulaşmaz. Uygulamayı sildiğinizde hepsi silinir. Ebeveyn ilerlemeyi istediği zaman ebeveyn alanından da sıfırlayabilir.
