@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** April 8, 2026
-**Last Updated:** April 8, 2026
+**Last Updated:** December 27, 2026
 
 ## 1. Introduction
 
@@ -38,8 +38,8 @@ The following data is processed entirely on your device and is **never transmitt
 
 - **Camera images** — used for real-time text and object recognition to help you discover new vocabulary
 - **Photo library images** — used for text and object recognition when you select a photo
-- **Audio recordings** — captured from the microphone for pronunciation assessment, processed on-device using Apple's Speech Recognition framework
-- **Object detection results** — generated on-device using machine learning models (CoreML)
+- **Audio recordings** — captured from the microphone for pronunciation assessment, processed on-device using Apple's Speech Recognition framework. If on-device recognition is not available on your device, pronunciation assessment is turned off rather than sending audio elsewhere
+- **Object recognition results** — generated on-device using Apple's Vision framework
 - **Text recognition results** — generated on-device using Apple's Vision framework
 - **Language analysis** — performed on-device using Apple's Natural Language framework
 
@@ -50,8 +50,18 @@ We automatically collect certain diagnostic information to maintain app quality:
 - **Crash data** — stack traces, device model, operating system version, and app version collected when the App crashes
 - **Performance data** — general performance metrics to identify and resolve issues
 - **Firebase installation ID** — a device-level identifier used by Firebase services for delivery and diagnostics
+- **Usage analytics** — app usage events (such as app opens, session activity and sending feedback) with basic device information, collected by Google Analytics for Firebase
 
-### 2.5 Research Data (Optional)
+### 2.5 Feedback You Send
+
+When you send feedback from within the App, we receive:
+
+- Your message and the category you choose
+- Your user ID, if you are signed in
+- App version and build number, iOS version, device model and language/region setting
+- The date and time of submission
+
+### 2.6 Research Data (Optional)
 
 If you opt in to our research program, we may additionally collect:
 
@@ -74,6 +84,8 @@ We use the information we collect for the following purposes:
 | Recognize text and objects from images | Camera/photo data (on-device only) |
 | Display mnemonic images for vocabulary | Search queries sent to Pexels API |
 | Diagnose crashes and improve stability | Crash data, performance data |
+| Understand how the App is used | Usage analytics |
+| Respond to and act on your feedback | Feedback message and the details listed in Section 2.5 |
 | Configure app features remotely | Device country, language, OS version, app version |
 | Conduct optional learning research | Research event data (if opted in) |
 
@@ -88,7 +100,8 @@ We use the following third-party services to operate the App. Each service recei
 | Service | Data Shared | Purpose |
 |---------|-------------|---------|
 | Firebase Authentication | Email, name, Apple ID token | User account management |
-| Cloud Firestore | Learning data, categories, progress, quiz results, settings | Cloud backup and cross-device sync |
+| Cloud Firestore | Learning data, categories, progress, quiz results, settings, feedback you send | Cloud backup, cross-device sync and feedback review |
+| Google Analytics for Firebase | App usage events, device info, app instance ID | Usage analytics |
 | Firebase Crashlytics | Crash logs, device info, user ID | Crash diagnosis and resolution |
 | Firebase Remote Config | Device country, language, OS version, app ID | Feature flags and app configuration |
 
@@ -110,8 +123,8 @@ Pexels Privacy Policy: [https://www.pexels.com/privacy-policy/](https://www.pexe
 | Service | Data Shared | Purpose |
 |---------|-------------|---------|
 | Sign in with Apple | Apple ID credential (identity token) | Account authentication |
-| Speech Recognition | Audio input (processed on-device on iOS 17+) | Pronunciation assessment |
-| Vision / CoreML | None (fully on-device) | Text and object recognition |
+| Speech Recognition | None (audio is processed on-device only) | Pronunciation assessment |
+| Vision | None (fully on-device) | Text and object recognition |
 | Natural Language | None (fully on-device) | Language detection and word analysis |
 | Translation | None (fully on-device) | Word and sentence translation |
 
@@ -145,6 +158,7 @@ We implement reasonable technical and organizational measures to protect your da
 - **Cloud data**: Retained in your Firebase account as long as your account exists.
 - **Crash logs**: Retained by Firebase Crashlytics for up to 90 days.
 - **Research data**: Retained locally on your device until you export or delete it.
+- **Feedback**: Retained until we no longer need it or you ask us to delete it.
 
 ### 7.2 Account and Data Deletion
 
@@ -154,6 +168,7 @@ You can delete your account directly within the App (Profile > Delete Account). 
 2. Your Firebase Authentication record is deleted.
 3. If you signed in with Apple, your Apple Sign in credentials are revoked.
 4. Local data on your device remains until you uninstall the App or delete it manually.
+5. Feedback you sent is **not** deleted automatically. Contact us (Section 14) to have it removed.
 
 Account deletion is permanent and cannot be undone. We aim to complete all deletion within 30 days of your request.
 
@@ -178,7 +193,7 @@ Regardless of your location, you have the right to:
 If you are located in the EEA, you have additional rights under the General Data Protection Regulation (GDPR):
 
 - **Legal basis for processing**: We process your data based on (a) your consent (account creation, device permissions), (b) contract performance (providing the learning service), and (c) legitimate interest (crash reporting and app stability).
-- **Data controller**: Kürşat Şimşek (contact details in Section 12).
+- **Data controller**: Kürşat Şimşek (contact details in Section 14).
 - **Data processors**: Google LLC (Firebase services) acts as a data processor on our behalf under Standard Contractual Clauses.
 - **Right to rectification**: You can correct your data within the App.
 - **Right to erasure**: You can delete your account as described in Section 7.2.
@@ -215,9 +230,9 @@ The App remains functional without these permissions. For example, you can add w
 
 We are committed to processing your data on-device whenever possible. The following features operate entirely on your device with **no data transmitted to external servers**:
 
-- **Object detection**: Uses CoreML models running locally on your device
+- **Object recognition**: Uses Apple's Vision framework on-device
 - **Text recognition**: Uses Apple's Vision framework on-device
-- **Speech recognition**: Uses Apple's Speech framework with on-device processing (iOS 17+)
+- **Speech recognition**: Uses Apple's Speech framework with on-device processing only
 - **Text-to-speech**: Uses Apple's AVFoundation framework locally
 - **Language detection and analysis**: Uses Apple's Natural Language framework on-device
 - **Translation**: Uses Apple's built-in translation capabilities on-device
