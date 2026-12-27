@@ -220,7 +220,7 @@ The App requests the following device permissions. Each is optional and you can 
 |------------|----------------|
 | **Camera** | To recognize text and objects in real-time for vocabulary discovery |
 | **Microphone** | To capture your pronunciation for assessment |
-| **Photo Library** | To recognize text and objects in images you select |
+| **Photos** | You choose single images with the system photo picker; the App does not get access to your library |
 | **Speech Recognition** | To evaluate your pronunciation accuracy |
 | **Notifications** | To send daily learning reminders (if enabled) |
 
