@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** April 8, 2026
-**Last Updated:** December 27, 2026
+**Last Updated:** January 1, 2027
 
 ## 1. Introduction
 
@@ -42,6 +42,8 @@ The following data is processed entirely on your device and is **never transmitt
 - **Object recognition results** — generated on-device using Apple's Vision framework
 - **Text recognition results** — generated on-device using Apple's Vision framework
 - **Language analysis** — performed on-device using Apple's Natural Language framework
+- **Apple Intelligence features** — example sentences, reading passages, quiz answer evaluation, word coaching and choosing what to search for in mnemonic images are generated on-device using Apple's Foundation Models framework (only on supported devices)
+- **Spotlight index** — your saved words are added to the on-device search index so you can find them in iOS search
 
 ### 2.4 Automatically Collected Data
 
@@ -50,7 +52,7 @@ We automatically collect certain diagnostic information to maintain app quality:
 - **Crash data** — stack traces, device model, operating system version, and app version collected when the App crashes
 - **Performance data** — general performance metrics to identify and resolve issues
 - **Firebase installation ID** — a device-level identifier used by Firebase services for delivery and diagnostics
-- **Usage analytics** — app usage events (such as app opens, session activity and sending feedback) with basic device information, collected by Google Analytics for Firebase
+- **Usage analytics** — app usage events (such as app opens, session activity and sending feedback) and the sign-in method you use, with basic device information, collected by Google Analytics for Firebase
 
 ### 2.5 Feedback You Send
 
@@ -61,15 +63,16 @@ When you send feedback from within the App, we receive:
 - App version and build number, iOS version, device model and language/region setting
 - The date and time of submission
 
-### 2.6 Research Data (Optional)
+### 2.6 Research Data (Study Participants)
 
-If you opt in to our research program, we may additionally collect:
+Research mode is off by default. We can turn it on remotely for participants of a learning study. While it is on, a **Research** section appears in Settings and the App records:
 
 - Learning event logs (e.g., quiz answers, flashcard interactions, camera detection events)
 - Session timestamps and response times
 - Study mode selections
+- The participant ID entered in Settings and the study group
 
-Research participation is entirely voluntary and can be opted out of at any time.
+This data is stored **only on your device** and is never sent automatically. We receive it only if you export the file yourself and send it to us. You can clear it from the Research section, and you can stop participating by contacting us (Section 14).
 
 ## 3. How We Use Your Information
 
@@ -87,7 +90,7 @@ We use the information we collect for the following purposes:
 | Understand how the App is used | Usage analytics |
 | Respond to and act on your feedback | Feedback message and the details listed in Section 2.5 |
 | Configure app features remotely | Device country, language, OS version, app version |
-| Conduct optional learning research | Research event data (if opted in) |
+| Conduct learning research | Research data you export and send to us |
 
 We do **not** use your data for advertising, profiling, or any purpose unrelated to the App's core functionality.
 
@@ -127,6 +130,8 @@ Pexels Privacy Policy: [https://www.pexels.com/privacy-policy/](https://www.pexe
 | Vision | None (fully on-device) | Text and object recognition |
 | Natural Language | None (fully on-device) | Language detection and word analysis |
 | Translation | None (fully on-device) | Word and sentence translation |
+| Foundation Models (Apple Intelligence) | None (fully on-device) | Example sentences, reading passages, answer evaluation, word coaching |
+| Core Spotlight | None (on-device index) | Finding saved words in iOS search |
 
 Apple Privacy Policy: [https://www.apple.com/privacy/](https://www.apple.com/privacy/)
 
@@ -157,24 +162,24 @@ We implement reasonable technical and organizational measures to protect your da
 - **Local data**: Retained on your device until you delete it manually or uninstall the App.
 - **Cloud data**: Retained in your Firebase account as long as your account exists.
 - **Crash logs**: Retained by Firebase Crashlytics for up to 90 days.
-- **Research data**: Retained locally on your device until you export or delete it.
+- **Research data**: Retained on your device until you clear it in the App or uninstall the App.
 - **Feedback**: Retained until we no longer need it or you ask us to delete it.
 
 ### 7.2 Account and Data Deletion
 
-You can delete your account directly within the App (Profile > Delete Account). When you delete your account:
+You can delete your account directly within the App (Settings > your account > Delete Account). When you delete your account:
 
 1. All your data stored in Cloud Firestore (words, categories, progress, quiz results, settings) is permanently deleted.
 2. Your Firebase Authentication record is deleted.
 3. If you signed in with Apple, your Apple Sign in credentials are revoked.
-4. Local data on your device remains until you uninstall the App or delete it manually.
+4. Your learning data on this device (words, categories, decks, sentences, progress, quiz results and research data) is deleted. Downloaded images and App preferences remain until you uninstall the App.
 5. Feedback you sent is **not** deleted automatically. Contact us (Section 14) to have it removed.
 
 Account deletion is permanent and cannot be undone. We aim to complete all deletion within 30 days of your request.
 
 ### 7.3 Data Export
 
-You can export your learning data (words, categories, progress, quiz results) in JSON or CSV format from within the App at any time.
+You can export your words and categories (JSON, including context sentences) or your words (CSV) from Settings at any time. To request a copy of other data, such as progress and quiz results, contact us (Section 14).
 
 ## 8. Your Rights
 
@@ -183,10 +188,10 @@ You can export your learning data (words, categories, progress, quiz results) in
 Regardless of your location, you have the right to:
 
 - **Access** your personal data stored in the App
-- **Export** your data in a portable format (JSON/CSV)
+- **Export** your words and categories in a portable format (JSON/CSV)
 - **Delete** your account and all associated cloud data
 - **Withdraw consent** for data collection at any time by deleting your account
-- **Manage device permissions** (camera, microphone, photos, speech recognition) through iOS Settings
+- **Manage device permissions** (camera, microphone, notifications) through iOS Settings
 
 ### 8.2 European Economic Area (EEA) Residents — GDPR
 
@@ -198,7 +203,7 @@ If you are located in the EEA, you have additional rights under the General Data
 - **Right to rectification**: You can correct your data within the App.
 - **Right to erasure**: You can delete your account as described in Section 7.2.
 - **Right to restrict processing**: You can request restriction by contacting us.
-- **Right to data portability**: You can export your data as described in Section 7.3.
+- **Right to data portability**: You can export your words and categories, or request other data, as described in Section 7.3.
 - **Right to object**: You can object to processing by contacting us.
 - **Right to lodge a complaint**: You may file a complaint with your local data protection authority.
 - **Data breach notification**: In the event of a data breach affecting your personal data, we will notify you and the relevant supervisory authority within 72 hours as required by law.
@@ -221,7 +226,6 @@ The App requests the following device permissions. Each is optional and you can 
 | **Camera** | To recognize text and objects in real-time for vocabulary discovery |
 | **Microphone** | To capture your pronunciation for assessment |
 | **Photos** | You choose single images with the system photo picker; the App does not get access to your library |
-| **Speech Recognition** | To evaluate your pronunciation accuracy |
 | **Notifications** | To send daily learning reminders (if enabled) |
 
 The App remains functional without these permissions. For example, you can add words manually without using the camera, and you can learn vocabulary without using pronunciation features.
@@ -237,6 +241,8 @@ We are committed to processing your data on-device whenever possible. The follow
 - **Language detection and analysis**: Uses Apple's Natural Language framework on-device
 - **Translation**: Uses Apple's built-in translation capabilities on-device
 - **Word embeddings**: Uses Apple's Natural Language word vectors stored on-device
+- **Generative features**: Uses Apple's Foundation Models framework on-device
+- **Search**: Uses Apple's Core Spotlight index on-device
 
 ## 11. Children's Privacy
 
